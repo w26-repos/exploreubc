@@ -45,7 +45,7 @@ class ForegroundLocationTracker(
     }
 
     /** Starts foreground location updates after permission has been granted. */
-    @SuppressLint("MissingPermission")
+    // @SuppressLint("MissingPermission")
     fun start() {
         if (isTracking) return
         isTracking = true
